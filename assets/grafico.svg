@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="396" viewBox="0 0 820 396">
+<rect width="820" height="396" fill="#eef0e6"/>
+<text x="36" y="46" font-family="monospace" font-size="29" font-weight="bold" fill="#1c2420">ARA 713 — vagões por release</text>
+<text x="36" y="72" font-family="monospace" font-size="16" fill="#4c5a50">6 releases · 224 commits · cadência mediana 19 dias · próxima v2.4.0</text>
+<text x="36" y="113" font-family="monospace" font-size="17" fill="#1c2420">v2.0.0 · 2026-09-10</text><rect x="270" y="92" width="430" height="27" fill="#8c2f1b"/><text x="712" y="113" font-family="monospace" font-size="17" fill="#1c2420">87 commits</text>
+<text x="36" y="159" font-family="monospace" font-size="17" fill="#1c2420">v2.1.0 · 2026-10-01</text><rect x="270" y="138" width="173" height="27" fill="#1f5c4d"/><text x="455" y="159" font-family="monospace" font-size="17" fill="#1c2420">35 commits</text>
+<text x="36" y="205" font-family="monospace" font-size="17" fill="#1c2420">v2.1.1 · 2026-10-20</text><rect x="270" y="184" width="44" height="27" fill="#b8860b"/><text x="326" y="205" font-family="monospace" font-size="17" fill="#1c2420">9 commits</text>
+<text x="36" y="251" font-family="monospace" font-size="17" fill="#1c2420">v2.2.0 · 2026-11-03</text><rect x="270" y="230" width="203" height="27" fill="#1f5c4d"/><text x="485" y="251" font-family="monospace" font-size="17" fill="#1c2420">41 commits</text>
+<text x="36" y="297" font-family="monospace" font-size="17" fill="#1c2420">v2.3.0 · 2026-11-24</text><rect x="270" y="276" width="188" height="27" fill="#1f5c4d"/><text x="470" y="297" font-family="monospace" font-size="17" fill="#1c2420">38 commits</text>
+<text x="36" y="343" font-family="monospace" font-size="17" fill="#1c2420">v2.3.1 · 2026-12-08</text><rect x="270" y="322" width="69" height="27" fill="#b8860b"/><text x="351" y="343" font-family="monospace" font-size="17" fill="#1c2420">14 commits</text>
+</svg>
