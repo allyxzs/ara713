@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes (100% offline)
+        run: |
+          chmod +x bin/ara713
+          python -m unittest discover -s tests -v
+      - name: Demo e gráfico determinísticos
+        run: |
+          ./bin/ara713 demo
+          ./bin/ara713 plano --atual 2.3.1 --tipo minor --projeto notas
+          ./bin/ara713 cadencia exemplo/releases.json
+          ./bin/ara713 grafico /tmp/ara713-grafico.svg
+          diff assets/grafico.svg /tmp/ara713-grafico.svg
