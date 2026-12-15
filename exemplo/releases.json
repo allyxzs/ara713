@@ -1,0 +1,12 @@
+{
+  "projeto": "notas",
+  "atual": "2.3.1",
+  "releases": [
+    {"versao": "2.3.1", "data": "2026-12-08", "commits": 14, "tipo": "patch"},
+    {"versao": "2.3.0", "data": "2026-11-24", "commits": 38, "tipo": "minor"},
+    {"versao": "2.2.0", "data": "2026-11-03", "commits": 41, "tipo": "minor"},
+    {"versao": "2.1.1", "data": "2026-10-20", "commits": 9, "tipo": "patch"},
+    {"versao": "2.1.0", "data": "2026-10-01", "commits": 35, "tipo": "minor"},
+    {"versao": "2.0.0", "data": "2026-09-10", "commits": 87, "tipo": "major"}
+  ]
+}
